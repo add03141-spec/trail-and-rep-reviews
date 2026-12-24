@@ -1,0 +1,112 @@
+[
+  {
+    "id": "portable-power-stations-camping",
+    "title": "Best Compact Portable Power Stations for Camping & Blackouts",
+    "category": "Camping & Outdoors",
+    "summary": "Compare four compact portable power stations from Jackery, EcoFlow, Bluetti, and Anker, with honest notes on capacity, output, charging speed, and realistic runtimes.",
+    "url": "posts/best-portable-power-stations-camping.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "powerstation",
+    "featured": true
+  },
+  {
+    "id": "ultralight-folding-camping-chairs",
+    "title": "Best Ultralight Compact Folding Camping Chairs for Backpacking",
+    "category": "Camping & Outdoors",
+    "summary": "Compare four ultralight folding camping chairs from Helinox, Trekology, Moon Lence, and Naturehike, with honest notes on weight, capacity, comfort, and stability.",
+    "url": "posts/best-ultralight-folding-camping-chairs.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "chair",
+    "featured": false
+  },
+  {
+    "id": "insulated-stainless-water-bottles",
+    "title": "Best Insulated Stainless Steel Water Bottles for Hiking & Everyday",
+    "category": "Camping & Outdoors",
+    "summary": "Compare four insulated stainless steel water bottles from Hydro Flask, YETI, Stanley, and Owala, covering lids, insulation claims, weight, and everyday usability.",
+    "url": "posts/best-insulated-stainless-water-bottles.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "bottle",
+    "featured": false
+  },
+  {
+    "id": "rechargeable-headlamps-hiking",
+    "title": "Best Bright Rechargeable LED Headlamps for Night Hiking & Running",
+    "category": "Camping & Outdoors",
+    "summary": "Compare four rechargeable LED headlamps from Black Diamond, Petzl, Nitecore, and BioLite, covering brightness, battery life, weight, and weather resistance.",
+    "url": "posts/best-rechargeable-headlamps-hiking.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "headlamp",
+    "featured": false
+  },
+  {
+    "id": "electric-cooler-boxes-road-trips",
+    "title": "Best 12V Portable Electric Car Coolers for Road Trips & Vanlife",
+    "category": "Camping & Outdoors",
+    "summary": "Compare four 12V portable electric car coolers from BougeRV, Dometic, ICECO, and Setpower, covering capacity, temperature range, power draw, and road-trip practicality.",
+    "url": "posts/best-electric-cooler-boxes-road-trips.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "cooler",
+    "featured": true
+  },
+  {
+    "id": "adjustable-dumbbells-home-gym",
+    "title": "Best Space-Saving Adjustable Dumbbells for Small Home Gyms",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare dial, twist-lock, and block-style adjustable dumbbells that replace a full rack in a corner, with honest notes on increments, handle feel, and durability trade-offs.",
+    "url": "posts/best-adjustable-dumbbells-home-gym.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "dumbbell",
+    "featured": true
+  },
+  {
+    "id": "percussion-massage-guns-recovery",
+    "title": "Best Quiet Deep-Tissue Percussion Massage Guns for Muscle Recovery",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare quiet percussion massage guns on amplitude, speed range, battery life, and weight, with sensible guidance on everyday muscle soreness and when to see a professional.",
+    "url": "posts/best-percussion-massage-guns-recovery.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "massagegun",
+    "featured": false
+  },
+  {
+    "id": "under-desk-walking-pads",
+    "title": "Best Compact Under-Desk Walking Pad Treadmills for Home Offices",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare slim under-desk walking pads on belt size, speed range, weight capacity, and storage, so you can add steps to the workday without a bulky treadmill.",
+    "url": "posts/best-under-desk-walking-pads.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "walkingpad",
+    "featured": false
+  },
+  {
+    "id": "pull-up-bars-doorway-no-screws",
+    "title": "Best Heavy-Duty Doorway Pull-Up Bars Without Screws or Drilling",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare no-drill doorway pull-up bars on door width fit, weight capacity, grip options, and frame protection, with honest safety notes for renters and small spaces.",
+    "url": "posts/best-pull-up-bars-doorway-no-screws.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pullupbar",
+    "featured": false
+  },
+  {
+    "id": "thick-non-slip-yoga-mats",
+    "title": "Best Extra-Thick Non-Slip Exercise & Yoga Mats for Hardwood Floors",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare extra-thick exercise and yoga mats on cushioning, grip, size, and material, with honest notes on balance trade-offs and protecting hardwood floors.",
+    "url": "posts/best-thick-non-slip-yoga-mats.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "yogamat",
+    "featured": false
+  }
+]
