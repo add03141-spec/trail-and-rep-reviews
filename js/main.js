@@ -18,6 +18,10 @@
     walkingpad: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 46h44M14 46a6 6 0 0 1 12 0M38 46a6 6 0 0 1 12 0M20 40h24"/></svg>`,
     pullupbar: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18h44M16 18v10M48 18v10M16 28h32"/></svg>`,
     yogamat: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="32" rx="9" ry="16"/><path d="M24 16h24a6 6 0 0 1 0 12H33M48 40v8H24"/></svg>`,
+    sleepingpad: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44h48M10 44v-6a6 6 0 0 1 6-6h32a6 6 0 0 1 6 6v6"/><path d="M18 32v12M28 32v12M38 32v12M48 32v12"/><circle cx="18" cy="24" r="5"/></svg>`,
+    campshower: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v10M22 28a10 8 0 0 1 20 0z"/><path d="M24 36l-2 5M32 37v6M40 36l2 5M26 48l-1 4M38 48l1 4"/></svg>`,
+    foamroller: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="20" cy="32" rx="8" ry="16"/><path d="M20 16h24a8 16 0 0 1 0 32H20M28 24h14M28 40h14"/></svg>`,
+    bands: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 14c10 10 18 26 28 36M46 14C36 24 28 40 18 50"/><path d="M14 10h8M42 10h8M14 54h8M42 54h8"/></svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 48 L26 18 L36 32 L42 24 L56 48 Z"/></svg>`,
   };
 

@@ -108,5 +108,49 @@
     "readTime": "6 min read",
     "icon": "yogamat",
     "featured": false
+  },
+  {
+    "id": "best-ultralight-inflatable-sleeping-pads",
+    "title": "Best Insulated Ultralight Inflatable Sleeping Pads for Camping",
+    "category": "Camping & Outdoors",
+    "summary": "Compare insulated ultralight sleeping pads from Therm-a-Rest, NEMO, Sea to Summit, and Klymit on warmth, weight, thickness, noise, and packed size.",
+    "url": "posts/best-ultralight-inflatable-sleeping-pads.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "sleepingpad",
+    "featured": false
+  },
+  {
+    "id": "best-portable-camping-shower-pumps",
+    "title": "Best Rechargeable Portable Camp Showers for Beach & Overlanding",
+    "category": "Camping & Outdoors",
+    "summary": "Compare portable camp showers from Geyser Systems, Ivation, KIPIDA, and Advanced Elements on flow, battery life, water efficiency, and setup.",
+    "url": "posts/best-portable-camping-shower-pumps.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "campshower",
+    "featured": false
+  },
+  {
+    "id": "best-foam-rollers-deep-tissue-recovery",
+    "title": "Best High-Density Foam Rollers for Back & Leg Muscle Recovery",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare high-density foam rollers from TriggerPoint, OPTP, 321 STRONG, and Amazon Basics on firmness, length, texture, and everyday recovery use.",
+    "url": "posts/best-foam-rollers-deep-tissue-recovery.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "foamroller",
+    "featured": false
+  },
+  {
+    "id": "best-resistance-bands-set-home-workouts",
+    "title": "Best Heavy-Duty Fabric & Tube Resistance Bands for Home Gym",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare resistance band sets from Serious Steel, Fit Simplify, Whatafit, and Arena Strength across long loops, fabric loops, and tube styles.",
+    "url": "posts/best-resistance-bands-set-home-workouts.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "bands",
+    "featured": false
   }
 ]
