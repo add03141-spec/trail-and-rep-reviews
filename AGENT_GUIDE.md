@@ -94,7 +94,7 @@ Every new or edited article MUST satisfy all four rules:
   <meta name="description" content="[150-char summary with no dollar amounts]">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -105,7 +105,7 @@ Every new or edited article MUST satisfy all four rules:
     <article class="article-container">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../index.html">Home</a> <span>/</span>
-        <a href="../index.html?category=Coffee+Brewing">Tech &amp; Gadgets</a> <span>/</span>
+        <a href="../index.html?category=Camping+%26+Outdoors">Camping &amp; Outdoors</a> <span>/</span>
         <span>[Short Label]</span>
       </nav>
 
@@ -148,7 +148,7 @@ Whenever you add a file inside `posts/`, append a matching object to the array i
   "url": "posts/your-new-slug.html",
   "date": "YYYY-MM-DD",
   "readTime": "6 min read",
-  "icon": "grinder",
+  "icon": "powerstation",
   "featured": false
 }
 ```
@@ -161,8 +161,8 @@ Whenever you add a file inside `posts/`, append a matching object to the array i
 - `date` — ISO format `YYYY-MM-DD`; homepage sorts newest-first automatically.
 - `featured` — Boolean (`true` / `false`). The homepage displays up to **3** featured articles (`featured: true`) in the Editor's Selection band.
 - `icon` — Matches a key inside `ICON_SVGS` in `js/main.js`:
-  - Coffee keys: `grinder`, `kettle`, `espresso`, `scale`, `frother`
-  - Kitchen keys: `airfryer`, `dutchoven`, `thermometer`, `knife`, `sealer`
+  - Camping keys: `powerstation`, `chair`, `bottle`, `headlamp`, `cooler`
+  - Gym keys: `dumbbell`, `massagegun`, `walkingpad`, `pullupbar`, `yogamat`
   - Fallback key: `default` (add new inline SVG keys to `ICON_SVGS` in `js/main.js` if desired).
 
 ---
