@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "bands",
     "featured": false
+  },
+  {
+    "id": "trekking-poles-knee-pain-hiking",
+    "title": "Best Trekking Poles for Knee Pain on Steep Hiking Descents",
+    "category": "Camping & Outdoors",
+    "summary": "Compare trekking poles from Black Diamond, LEKI, Cascade Mountain Tech, and TrailBuddy on grip comfort, locks, weight, and downhill stability for sore knees.",
+    "url": "posts/best-trekking-poles-knee-pain-hiking.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "trekkingpoles",
+    "featured": false
+  },
+  {
+    "id": "mosquito-repellent-camping",
+    "title": "Best Mosquito Repellents for Camping: Zone Devices & Sprays",
+    "category": "Camping & Outdoors",
+    "summary": "Compare mosquito protection from Thermacell, OFF!, and Repel across scent-free zone devices and skin sprays, covering coverage, runtime, and camp practicality.",
+    "url": "posts/best-mosquito-repellent-camping.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "mosquito",
+    "featured": false
+  },
+  {
+    "id": "heating-pads-back-neck-pain-recovery",
+    "title": "Best Heating Pads for Sore Backs & Necks After Workouts",
+    "category": "Home Gym & Recovery",
+    "summary": "Compare electric heating pads from Sunbeam, Pure Enrichment, Comfytemp, and REVIX on size, heat settings, auto shut-off, and back and neck coverage.",
+    "url": "posts/best-heating-pads-back-neck-pain-recovery.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "heatingpad",
+    "featured": false
   }
 ]
